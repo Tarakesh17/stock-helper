@@ -1,7 +1,7 @@
 {
  "version": 1,
  "start_date": "2026-10-15",
- "last_date": "2026-11-26",
+ "last_date": "2026-11-30",
  "cost_pct": 0.2,
  "benchmark": {
   "symbol": "^NSEI",
@@ -117,46 +117,41 @@
    [
     "2026-11-26",
     25884.5
+   ],
+   [
+    "2026-11-27",
+    25607.19921875
+   ],
+   [
+    "2026-11-30",
+    26150.55078125
    ]
   ]
  },
  "agents": {
   "rules": {
-   "cash": 2008.3073352050815,
+   "cash": 2478.427309814462,
    "positions": {
-    "TCS.NS": {
-     "qty": 13,
-     "cost": 31900.674,
-     "since": "2026-10-28",
-     "last": 2640.300048828125
-    },
     "INFY.NS": {
      "qty": 29,
      "cost": 33390.54709057617,
      "since": "2026-10-30",
-     "last": 1183.0
+     "last": 1184.4000244140625
     },
     "RELIANCE.NS": {
      "qty": 24,
-     "cost": 32700.47157421875,
-     "since": "2026-11-25",
-     "last": 1396.199951171875
+     "cost": 33402.672,
+     "since": "2026-11-30",
+     "last": 1383.4000244140625
+    },
+    "TCS.NS": {
+     "qty": 13,
+     "cost": 33631.828127929686,
+     "since": "2026-11-30",
+     "last": 2600.199951171875
     }
    },
-   "orders": [
-    {
-     "date": "2026-11-26",
-     "symbol": "RELIANCE.NS",
-     "side": "SELL",
-     "reason": "SELL signal"
-    },
-    {
-     "date": "2026-11-26",
-     "symbol": "TCS.NS",
-     "side": "SELL",
-     "reason": "SELL signal"
-    }
-   ],
+   "orders": [],
    "curve": [
     [
      "2026-10-15",
@@ -269,6 +264,14 @@
     [
      "2026-11-26",
      104148.01
+    ],
+    [
+     "2026-11-27",
+     102900.63
+    ],
+    [
+     "2026-11-30",
+     103830.23
     ]
    ],
    "trades": [
@@ -301,36 +304,76 @@
      "value": 32700.47,
      "pnl": null,
      "reason": "BUY signal"
+    },
+    {
+     "date": "2026-11-27",
+     "symbol": "RELIANCE.NS",
+     "side": "SELL",
+     "qty": 24,
+     "price": 1393.8,
+     "value": 33384.3,
+     "pnl": 683.83,
+     "reason": "SELL signal"
+    },
+    {
+     "date": "2026-11-27",
+     "symbol": "TCS.NS",
+     "side": "SELL",
+     "qty": 13,
+     "price": 2629.9,
+     "value": 34120.32,
+     "pnl": 2219.65,
+     "reason": "SELL signal"
+    },
+    {
+     "date": "2026-11-30",
+     "symbol": "RELIANCE.NS",
+     "side": "BUY",
+     "qty": 24,
+     "price": 1389.0,
+     "value": 33402.67,
+     "pnl": null,
+     "reason": "BUY signal"
+    },
+    {
+     "date": "2026-11-30",
+     "symbol": "TCS.NS",
+     "side": "BUY",
+     "qty": 13,
+     "price": 2581.9,
+     "value": 33631.83,
+     "pnl": null,
+     "reason": "BUY signal"
     }
    ],
    "counts": {
-    "trades": 3,
-    "closed": 0,
-    "wins": 0
+    "trades": 7,
+    "closed": 2,
+    "wins": 2
    }
   },
   "model": {
-   "cash": 70169.43599047852,
+   "cash": 69806.09719555665,
    "positions": {
-    "RELIANCE.NS": {
-     "qty": 25,
-     "cost": 34318.5,
-     "since": "2026-11-18",
-     "last": 1396.199951171875
+    "INFY.NS": {
+     "qty": 29,
+     "cost": 34259.382,
+     "since": "2026-11-27",
+     "last": 1184.4000244140625
     }
    },
    "orders": [
     {
-     "date": "2026-11-26",
-     "symbol": "INFY.NS",
+     "date": "2026-11-30",
+     "symbol": "RELIANCE.NS",
      "side": "BUY",
-     "reason": "up-chance 63%"
+     "reason": "up-chance 56%"
     },
     {
-     "date": "2026-11-26",
+     "date": "2026-11-30",
      "symbol": "TCS.NS",
      "side": "BUY",
-     "reason": "up-chance 65%"
+     "reason": "up-chance 58%"
     }
    ],
    "curve": [
@@ -445,6 +488,14 @@
     [
      "2026-11-26",
      105074.43
+    ],
+    [
+     "2026-11-27",
+     103048.18
+    ],
+    [
+     "2026-11-30",
+     104153.7
     ]
    ],
    "trades": [
@@ -677,12 +728,52 @@
      "value": 34318.5,
      "pnl": null,
      "reason": "up-chance 60%"
+    },
+    {
+     "date": "2026-11-27",
+     "symbol": "INFY.NS",
+     "side": "BUY",
+     "qty": 29,
+     "price": 1179.0,
+     "value": 34259.38,
+     "pnl": null,
+     "reason": "up-chance 63%"
+    },
+    {
+     "date": "2026-11-27",
+     "symbol": "TCS.NS",
+     "side": "BUY",
+     "qty": 13,
+     "price": 2629.9,
+     "value": 34257.08,
+     "pnl": null,
+     "reason": "up-chance 65%"
+    },
+    {
+     "date": "2026-11-30",
+     "symbol": "RELIANCE.NS",
+     "side": "SELL",
+     "qty": 25,
+     "price": 1389.0,
+     "value": 34655.55,
+     "pnl": 337.05,
+     "reason": "up-chance 46%"
+    },
+    {
+     "date": "2026-11-30",
+     "symbol": "TCS.NS",
+     "side": "SELL",
+     "qty": 13,
+     "price": 2581.9,
+     "value": 33497.57,
+     "pnl": -759.51,
+     "reason": "up-chance 47%"
     }
    ],
    "counts": {
-    "trades": 23,
-    "closed": 11,
-    "wins": 6
+    "trades": 27,
+    "closed": 13,
+    "wins": 7
    }
   }
  }
