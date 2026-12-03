@@ -1,7 +1,7 @@
 {
  "version": 1,
  "start_date": "2026-10-15",
- "last_date": "2026-12-02",
+ "last_date": "2026-12-03",
  "cost_pct": 0.2,
  "benchmark": {
   "symbol": "^NSEI",
@@ -133,6 +133,10 @@
    [
     "2026-12-02",
     25670.0
+   ],
+   [
+    "2026-12-03",
+    25648.5
    ]
   ]
  },
@@ -144,19 +148,19 @@
      "qty": 29,
      "cost": 33390.54709057617,
      "since": "2026-10-30",
-     "last": 1156.0
+     "last": 1151.800048828125
     },
     "RELIANCE.NS": {
      "qty": 24,
      "cost": 33402.672,
      "since": "2026-11-30",
-     "last": 1349.0999755859375
+     "last": 1335.699951171875
     },
     "TCS.NS": {
      "qty": 13,
      "cost": 33631.828127929686,
      "since": "2026-11-30",
-     "last": 2522.300048828125
+     "last": 2500.0
     }
    },
    "orders": [],
@@ -288,6 +292,10 @@
     [
      "2026-12-02",
      101170.73
+    ],
+    [
+     "2026-12-03",
+     100437.43
     ]
    ],
    "trades": [
@@ -369,39 +377,21 @@
    }
   },
   "model": {
-   "cash": 35134.35486254884,
+   "cash": 69504.16325341797,
    "positions": {
-    "INFY.NS": {
-     "qty": 29,
-     "cost": 34259.382,
-     "since": "2026-11-27",
-     "last": 1156.0
-    },
-    "RELIANCE.NS": {
-     "qty": 25,
-     "cost": 34518.9,
-     "since": "2026-12-01",
-     "last": 1349.0999755859375
+    "TCS.NS": {
+     "qty": 13,
+     "cost": 33203.274,
+     "since": "2026-12-03",
+     "last": 2500.0
     }
    },
    "orders": [
     {
-     "date": "2026-12-02",
-     "symbol": "INFY.NS",
-     "side": "SELL",
-     "reason": "up-chance 44%"
-    },
-    {
-     "date": "2026-12-02",
-     "symbol": "RELIANCE.NS",
-     "side": "SELL",
-     "reason": "up-chance 41%"
-    },
-    {
-     "date": "2026-12-02",
+     "date": "2026-12-03",
      "symbol": "TCS.NS",
-     "side": "BUY",
-     "reason": "up-chance 55%"
+     "side": "SELL",
+     "reason": "up-chance 42%"
     }
    ],
    "curve": [
@@ -532,6 +522,10 @@
     [
      "2026-12-02",
      102385.85
+    ],
+    [
+     "2026-12-03",
+     102004.16
     ]
    ],
    "trades": [
@@ -834,11 +828,41 @@
      "value": 33584.5,
      "pnl": -152.84,
      "reason": "up-chance 43%"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "INFY.NS",
+     "side": "SELL",
+     "qty": 29,
+     "price": 1164.0,
+     "value": 33688.49,
+     "pnl": -570.89,
+     "reason": "up-chance 44%"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "RELIANCE.NS",
+     "side": "SELL",
+     "qty": 25,
+     "price": 1358.1,
+     "value": 33884.59,
+     "pnl": -634.31,
+     "reason": "up-chance 41%"
+    },
+    {
+     "date": "2026-12-03",
+     "symbol": "TCS.NS",
+     "side": "BUY",
+     "qty": 13,
+     "price": 2549.0,
+     "value": 33203.27,
+     "pnl": null,
+     "reason": "up-chance 55%"
     }
    ],
    "counts": {
-    "trades": 30,
-    "closed": 14,
+    "trades": 33,
+    "closed": 16,
     "wins": 7
    }
   }
