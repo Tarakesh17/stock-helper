@@ -1,7 +1,7 @@
 {
  "version": 1,
  "start_date": "2026-10-15",
- "last_date": "2026-12-29",
+ "last_date": "2026-12-30",
  "cost_pct": 0.2,
  "benchmark": {
   "symbol": "^NSEI",
@@ -205,40 +205,31 @@
    [
     "2026-12-29",
     25274.849609375
+   ],
+   [
+    "2026-12-30",
+    25078.650390625
    ]
   ]
  },
  "agents": {
   "rules": {
-   "cash": 2478.427309814462,
+   "cash": 31771.72330981446,
    "positions": {
     "INFY.NS": {
      "qty": 29,
      "cost": 33390.54709057617,
      "since": "2026-10-30",
-     "last": 1088.5
-    },
-    "RELIANCE.NS": {
-     "qty": 24,
-     "cost": 33402.672,
-     "since": "2026-11-30",
-     "last": 1221.0
+     "last": 1088.0
     },
     "TCS.NS": {
      "qty": 13,
      "cost": 33631.828127929686,
      "since": "2026-11-30",
-     "last": 2470.699951171875
+     "last": 2432.39990234375
     }
    },
-   "orders": [
-    {
-     "date": "2026-12-29",
-     "symbol": "RELIANCE.NS",
-     "side": "SELL",
-     "reason": "SELL signal"
-    }
-   ],
+   "orders": [],
    "curve": [
     [
      "2026-10-15",
@@ -439,6 +430,10 @@
     [
      "2026-12-29",
      95468.03
+    ],
+    [
+     "2026-12-30",
+     94944.92
     ]
    ],
    "trades": [
@@ -511,18 +506,35 @@
      "value": 33631.83,
      "pnl": null,
      "reason": "BUY signal"
+    },
+    {
+     "date": "2026-12-30",
+     "symbol": "RELIANCE.NS",
+     "side": "SELL",
+     "qty": 24,
+     "price": 1223.0,
+     "value": 29293.3,
+     "pnl": -4109.38,
+     "reason": "SELL signal"
     }
    ],
    "counts": {
-    "trades": 7,
-    "closed": 2,
+    "trades": 8,
+    "closed": 3,
     "wins": 2
    }
   },
   "model": {
    "cash": 98096.22336914061,
    "positions": {},
-   "orders": [],
+   "orders": [
+    {
+     "date": "2026-12-30",
+     "symbol": "RELIANCE.NS",
+     "side": "BUY",
+     "reason": "up-chance 55%"
+    }
+   ],
    "curve": [
     [
      "2026-10-15",
@@ -722,6 +734,10 @@
     ],
     [
      "2026-12-29",
+     98096.22
+    ],
+    [
+     "2026-12-30",
      98096.22
     ]
    ],
